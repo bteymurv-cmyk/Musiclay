@@ -27,7 +27,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir project
-          unzip -q Musiclay-Android-ClientID-1.zip -d project
+          unzip -q Musiclay-Android-ClientID.zip -d project
 
       - name: Build APK
         working-directory: project
